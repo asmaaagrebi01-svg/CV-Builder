@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CV Builder</h1>
+        <p>Créez votre CV professionnel facilement</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+            <h2>Mes informations</h2>
+
+            <form id="cv-form">
+                <!-- Profil professionnel -->
+                <label for="profile">Profil professionnel</label>
+                <textarea id="profile" placeholder="Présentez-vous en quelques phrases"></textarea>
+                <label for="fullname">Nom et prénom</label>
+                <input type="text" id="fullname" placeholder="Ex : Asma Agrebi" required>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" placeholder="Ex : asma@email.com">
+
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" placeholder="Ex : 20 000 000">
+
+                <label for="address">Adresse</label>
+                <input type="text" id="address" placeholder="Ex : Sfax, Tunisie">
+
+                <label for="photo">Photo (facultative)</label>
+                <input type="file" id="photo" accept="image/*">
+                <!-- Section Formation -->
+                 <h3>Formation</h3>
+                 <label for="diploma">Diplôme</label>
+                 <input type="text" id="diploma" placeholder="Ex : Licence en informatique">
+                 <label for="school">Établissement</label>
+                 <input type="text" id="school" placeholder="Ex : ESC Sfax">
+                 <label for="year">Année</label>
+                 <input type="text" id="year" placeholder="Ex : 2026 - 2027">
+                 <!-- Section Expérience professionnelle -->
+                  <h3>Expérience professionnelle</h3>
+                  <label for="job">Poste occupé</label>
+                  <input type="text" id="job" placeholder="Ex : Stagiaire en informatique">
+                  <label for="company">Entreprise</label>
+                  <input type="text" id="company" placeholder="Ex : Société ABC">
+                  <label for="period">Période</label>
+                  <input type="text" id="period" placeholder="Ex : Juin 2026 - Août 2026">
+                  <label for="description">Description</label>
+                  <textarea id="description" placeholder="Décrivez vos missions"></textarea>
+                  <!-- Section Compétences -->
+                    <h3>Compétences</h3>
+                    <label for="skills">Mes compétences</label>
+                    <textarea id="skills" placeholder="Ex : HTML, CSS, JavaScript, travail en équipe"></textarea>
+                <button type="submit">Générer mon CV</button>
+                <button type="reset" id="reset-btn">Réinitialiser</button>
+            </form>
+        </section>
+
+        <section class="cv-section">
+            <h2>Aperçu de mon CV</h2>
+            <button type="button" id="print-btn">Imprimer / Enregistrer en PDF</button>
+            <div id="cv-preview">
+                <h2 id="cv-name">Votre nom apparaîtra ici</h2>
+                <p id="cv-email">Votre e-mail</p>
+                <p id="cv-phone">Votre téléphone</p>
+                <p id="cv-address">Votre adresse</p>
+                <h3>PROFIL PROFESSIONNEL</h3>
+                <p id="cv-profile"></p>
+                <h3>FORMATION</h3>
+                <p id="cv-diploma"></p>
+                <p id="cv-school"></p>
+                <p id="cv-year"></p>
+                <h3>EXPÉRIENCE PROFESSIONNELLE</h3>
+                <p id="cv-job"></p>
+                <p id="cv-company"></p>
+                <p id="cv-period"></p>
+                <p id="cv-description"></p>
+                <h3>COMPÉTENCES</h3>
+                <p id="cv-skills"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
